@@ -1,17 +1,17 @@
 {
   "username": "furyydev",
-  "generated_at": "2026-12-05T11:51:09Z",
+  "generated_at": "2026-12-06T11:47:33Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 193,
-  "active_days": 69,
-  "avg_per_active_day": 2.8,
+  "total_contributions": 207,
+  "active_days": 68,
+  "avg_per_active_day": 3.0,
   "current_streak": {
-    "length": 0,
-    "start": null,
-    "end": null
+    "length": 1,
+    "start": "2026-12-06",
+    "end": "2026-12-06"
   },
   "longest_streak": {
     "length": 5,
@@ -24,12 +24,8 @@
   },
   "monthly": [
     {
-      "month": "2025-11",
-      "total": 0
-    },
-    {
       "month": "2025-12",
-      "total": 27
+      "total": 23
     },
     {
       "month": "2026-01",
@@ -57,7 +53,7 @@
     },
     {
       "month": "2026-07",
-      "total": 41
+      "total": 54
     },
     {
       "month": "2026-08",
@@ -77,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 0
+      "total": 5
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 1
-    },
-    {
-      "date": "2025-12-05",
-      "count": 2
-    },
-    {
-      "date": "2025-12-06",
-      "count": 1
-    },
     {
       "date": "2025-12-07",
       "count": 2
@@ -947,7 +915,7 @@
     },
     {
       "date": "2026-07-04",
-      "count": 4
+      "count": 16
     },
     {
       "date": "2026-07-05",
@@ -1003,7 +971,7 @@
     },
     {
       "date": "2026-07-18",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-07-19",
@@ -1564,6 +1532,10 @@
     {
       "date": "2026-12-05",
       "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "count": 5
     }
   ]
 }
